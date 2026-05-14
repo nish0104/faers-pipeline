@@ -1,0 +1,25 @@
+# FAERS Drug Adverse Event Pipeline - Dependencies
+
+# --- Phase 1: Ingestion ---
+requests==2.31.0
+python-dotenv==1.0.1
+
+# --- Phase 2: Cleaning ---
+pandas==2.2.3
+pyarrow==16.0.0
+numpy==1.26.4
+
+# --- Phase 3: Analysis ---
+scipy==1.13.0
+
+# --- Phase 4: Visualization ---
+networkx==3.3
+plotly==5.22.0
+pyvis==0.3.2
+
+# --- Phase 5: Dashboard ---
+streamlit==1.35.0
+
+# --- Utilities ---
+tqdm==4.66.4
+loguru==0.7.2

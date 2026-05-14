@@ -1,0 +1,8 @@
+﻿venv/
+data/raw/
+data/cleaned/
+data/analysis/
+logs/
+__pycache__/
+*.pyc
+.env
